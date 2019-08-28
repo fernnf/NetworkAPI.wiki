@@ -65,3 +65,46 @@ A navegação pode ser geral com todas as subredes, e cada uma delas podem exibi
 Mas também e possível visualizar as informações de forma individual.
 
 ![](https://github.com/fernnf/NetworkAPI/blob/master/NetworkAPI/images/telashowuserindividual.png)
+
+## Adicionando uma Subrede. 
+
+1. Clique no botão Add. E preencha o fomulário com informações da subrede.
+
+ ![](https://github.com/fernnf/NetworkAPI/blob/master/NetworkAPI/images/telaaddnet.png)
+
+2. Após a preenchimento clique no botão Enviar
+
+## Removendo uma Subrede.
+
+1. Clique no botão Delete. Escolha a subrede pelo nome e clique no botão Send.
+
+![](https://github.com/fernnf/NetworkAPI/blob/master/NetworkAPI/images/teladelnet.png)
+
+## Visualizando informações dos usuários
+
+1. Vá no menu e clique na opção Node. Depois no botão Show:
+
+![](https://github.com/fernnf/NetworkAPI/blob/master/NetworkAPI/images/telashownode.png)
+
+## Adicionando um Usuário. 
+
+1. Clique no botão Add. E preencha o fomulário com informações da subrede.
+
+ ![](https://github.com/fernnf/NetworkAPI/blob/master/NetworkAPI/images/telaaddnode.png)
+
+2. Após a preenchimento clique no botão Enviar
+
+## Removendo um Usuário.
+
+1. Clique no botão Delete. Escolha a usuário pelo nome e clique no botão Send.
+
+![](https://github.com/fernnf/NetworkAPI/blob/master/NetworkAPI/images/teladelnode.png)
+
+
+## API Rest 
+
+* A API Rest pode ser acessada através do endereço http://127.0.0.1:8000/api/v1/<action>:
+ * `http://127.0.0.1:8000/api/v1/networks`: E possível executar GET e POST em subredes.
+ * `http://127.0.0.1:8000/api/v1/network/<id>`:  E possível executar GET, DELETE e UPDATE em subredes.
+ * `http://127.0.0.1:8000/api/v1/nodes`: E possível executar GET e POST em usuários.
+ * `http://127.0.0.1:8000/api/v1/node/<id>`:  E possível executar GET, DELETE e UPDATE em usuários.
